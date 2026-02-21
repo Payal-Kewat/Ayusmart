@@ -1,0 +1,120 @@
+.auth-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 47, 40, 0.5);
+  backdrop-filter: blur(8px);
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  animation: authOverlayIn 0.25s var(--ease-out);
+}
+
+.auth-modal {
+  background: var(--color-cream);
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  position: relative;
+  box-shadow: var(--shadow-luxury);
+  animation: authModalIn 0.35s var(--ease-out);
+}
+
+.auth-modal__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--color-muted);
+  border-radius: var(--radius);
+  transition: background 0.2s, color 0.2s;
+}
+
+.auth-modal__close:hover {
+  background: var(--color-sand);
+  color: var(--color-forest);
+}
+
+.auth-modal__title {
+  font-size: 1.5rem;
+  color: var(--color-forest);
+  margin-bottom: 1.5rem;
+  padding-right: 2rem;
+}
+
+.auth-form__group {
+  margin-bottom: 1rem;
+}
+
+.auth-form__group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: 0.35rem;
+}
+
+.auth-form__group input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(26, 47, 40, 0.15);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-family: var(--font-body);
+  background: white;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.auth-form__group input:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 3px rgba(166, 124, 82, 0.12);
+}
+
+.auth-form__submit {
+  width: 100%;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.auth-modal__switch {
+  text-align: center;
+  margin-top: 1.25rem;
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+
+.auth-modal__link {
+  color: var(--color-gold);
+  font-weight: 500;
+  text-decoration: underline;
+  padding: 0;
+  font-size: inherit;
+}
+
+.auth-modal__link:hover {
+  color: var(--color-forest);
+}
+
+@keyframes authOverlayIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes authModalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}

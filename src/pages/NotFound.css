@@ -1,0 +1,21 @@
+.notfound {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound-inner {
+  text-align: center;
+}
+
+.notfound-inner h1 {
+  font-size: 4rem;
+  color: var(--color-forest);
+  margin-bottom: 0.5rem;
+}
+
+.notfound-inner p {
+  color: var(--color-muted);
+  margin-bottom: 1.5rem;
+}
